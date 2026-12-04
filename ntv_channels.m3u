@@ -1,23 +1,23 @@
 #EXTM3U
 # NTV Live Channels
 # Playlist created by @kgkaku
-# Generated on: 03-12-2026 at 11:22:16 PM
+# Generated on: 04-12-2026 at 11:36:24 AM
 # Total Channels: 6 | Active: 6
 
 #EXTINF:-1 tvg-id="1" tvg-name="ntv" tvg-logo="https://ntv.newitventure.com/images/channel_logos/1.png",NTV
-https://nplb.truestreamz.com/ntvlivestream/ntvnational-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMy8yMDI2IDExOjIyOjEwIFBNJmhhc2hfdmFsdWU9MmhmVDNGK3RzQUlxWlRXaGx6V1R0UT09JnZhbGlkbWludXRlcz0xNSZpZD0x
+https://nplb.truestreamz.com/ntvlivestream/ntvnational-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNC8yMDI2IDExOjM2OjE4IEFNJmhhc2hfdmFsdWU9Z2pwSkwxamlNYlU3R3lnL21RcXc5Zz09JnZhbGlkbWludXRlcz0xNSZpZD0x
 
 #EXTINF:-1 tvg-id="2" tvg-name="ntv-plus" tvg-logo="https://ntv.newitventure.com/images/channel_logos/2.png",NTV Plus
-https://nplb.truestreamz.com/ntvlivestream/ntvplus-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMy8yMDI2IDExOjIyOjExIFBNJmhhc2hfdmFsdWU9Q01ocDViMUxmSUYrZXE2RVhJZ2pndz09JnZhbGlkbWludXRlcz0xNSZpZD0x
+https://nplb.truestreamz.com/ntvlivestream/ntvplus-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNC8yMDI2IDExOjM2OjE5IEFNJmhhc2hfdmFsdWU9bG5ycHB4aHRrUmdnbG0yR2hHY1RCZz09JnZhbGlkbWludXRlcz0xNSZpZD0x
 
 #EXTINF:-1 tvg-id="3" tvg-name="ntv-news" tvg-logo="https://ntv.newitventure.com/images/channel_logos/3.png",NTV News
-https://nplb.truestreamz.com/ntvlivestream/ntvnews-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMy8yMDI2IDExOjIyOjEyIFBNJmhhc2hfdmFsdWU9a3JUTk5OU29uL0pQZjdYRnYvQWYrZz09JnZhbGlkbWludXRlcz0xNSZpZD0x
+https://nplb.truestreamz.com/ntvlivestream/ntvnews-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNC8yMDI2IDExOjM2OjIwIEFNJmhhc2hfdmFsdWU9TUROdnFGUjEvb1N2TnFZZkw3UE9SZz09JnZhbGlkbWludXRlcz0xNSZpZD0x
 
 #EXTINF:-1 tvg-id="4" tvg-name="ntv-kohalpur" tvg-logo="https://ntv.newitventure.com/images/channel_logos/4.png",NTV Kohalpur
-https://nplb.truestreamz.com/ntvlivestream/ntvkohalpur-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMy8yMDI2IDExOjIyOjEzIFBNJmhhc2hfdmFsdWU9cStlOFJ0enhFL1lkZEQyRnAxVmdEdz09JnZhbGlkbWludXRlcz0xNSZpZD0x
+https://nplb.truestreamz.com/ntvlivestream/ntvkohalpur-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNC8yMDI2IDExOjM2OjIxIEFNJmhhc2hfdmFsdWU9R1ltZTkvRVMrQnBkcnI2TTJFL1BhQT09JnZhbGlkbWludXRlcz0xNSZpZD0x
 
 #EXTINF:-1 tvg-id="600" tvg-name="ntv-itahari" tvg-logo="https://ntv.newitventure.com/images/channel_logos/600.png",NTV Itahari
-https://cloud.truestreamz.com/ntvlivestream/ntvithari-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMy8yMDI2IDExOjIyOjE0IFBNJmhhc2hfdmFsdWU9MkZRa0FKM3A1bS90dlQ5bXNFZUhtUT09JnZhbGlkbWludXRlcz0xNSZpZD0x
+https://cloud.truestreamz.com/ntvlivestream/ntvithari-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNC8yMDI2IDExOjM2OjIyIEFNJmhhc2hfdmFsdWU9V0VFLzlrZG1lN3RhRUtyOGlKZEhUUT09JnZhbGlkbWludXRlcz0xNSZpZD0x
 
 #EXTINF:-1 tvg-id="602" tvg-name="ntv-world" tvg-logo="https://ntv.newitventure.com/images/channel_logos/602.webp",NTV WORLD
-https://nplb.truestreamz.com/ntvlivestream/ntvplus-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMy8yMDI2IDExOjIyOjE1IFBNJmhhc2hfdmFsdWU9VEVhYkI2TFBUdnozQU5nMmxuRER3QT09JnZhbGlkbWludXRlcz0xNSZpZD0x
+https://nplb.truestreamz.com/ntvlivestream/ntvplus-abr.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNC8yMDI2IDExOjM2OjIzIEFNJmhhc2hfdmFsdWU9KzhuUlUySzk4MDMrTXIxd015OVdmQT09JnZhbGlkbWludXRlcz0xNSZpZD0x
